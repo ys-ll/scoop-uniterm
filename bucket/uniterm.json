@@ -1,12 +1,12 @@
 {
-  "version": "1.9.5",
+  "version": "2.2.0",
   "description": "Lightweight all-in-one terminal emulator with built-in AI Agent",
   "homepage": "https://uniterm.net",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ys-ll/uniterm/releases/download/v1.9.5/uniterm-windows-amd64-portable-v1.9.5.zip",
-      "hash": "sha256:3eb162e756e21fc39d5b7ad0e1e7a9423f94f84fcaa5cdcc6567631379c55500"
+      "url": "https://github.com/ys-ll/uniterm/releases/download/v2.2.0/uniterm-windows-amd64-portable-v2.2.0.zip",
+      "hash": "sha256:c74ddf5728f2b67ca8c488e8f12fb84e7c419b288d3980ae2f1cbdaf980ea788"
     }
   },
   "bin": "uniTerm.exe",
